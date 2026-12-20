@@ -5,11 +5,16 @@
 
 **my name is wunny or you can call me bunny also!! ^_^**
 
-          i use _She/Her_ but also _She/they_ !!
+      
+          
+          i use *She/Her* but also *She/they* !!
 
-<img width="736" height="736" alt="85120499f4cd8893f9e5d5a16a233a28" src="https://github.com/user-attachments/assets/12981184-a5b3-4319-8e99-cdfb18bcf1ee" />
+   
+   <img width="736" height="500" alt="85120499f4cd8893f9e5d5a16a233a28" src="https://github.com/user-attachments/assets/12981184-a5b3-4319-8e99-cdfb18bcf1ee" />
 
 my favorite color is soft Pink and White 🤍🤍
+
+
 
 
 i don't know what to add :<<
@@ -17,3 +22,5 @@ i don't know what to add :<<
 
 
 <img width="589" height="610" alt="a02ceff0a6a213f40c86285234dc0d1a" src="https://github.com/user-attachments/assets/6b645b6a-dc68-4ad5-b1e1-713e90a53f6e" />
+
+BYE BYEE MY BUNNY!! >n<
